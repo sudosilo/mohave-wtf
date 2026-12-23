@@ -180,13 +180,13 @@ var MOHAVE_CATALOG = [
  },
  {
   "id": "looper",
-  "url": "https://looper-sooty.vercel.app",
+  "url": "https://sudosilo.github.io/2026-04-20-blue-dustdevil/",
   "line": "Multimedia and Audio",
   "date": "2026-10-14",
-  "title": "LOOPER",
+  "title": "Dust Devil",
   "tag": "Tap a pad to begin.",
   "blurb": "A pad and synth loop recorder. Tap pads to build a loop, stack layers, save favorites, and play in sync with the band room across phones.",
-  "ver": "2.0",
+  "ver": "4.0",
   "spec": {
    "engine": "2D canvas graphics",
    "audio": "Web Audio synthesis and playback",
