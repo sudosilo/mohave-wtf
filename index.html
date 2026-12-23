@@ -33,14 +33,6 @@ input[type=text] { width: 130px; }
 #tabs { display: flex; flex-wrap: wrap; gap: 2px; padding: 8px 8px 0; background: #fff; border-bottom: 2px solid #000080; }
 #tabs a { display: block; padding: 4px 10px 3px; background: #e0e0e0; border: 1px solid #808080; border-bottom: none; color: #000080; text-decoration: none; font-size: 11px; font-weight: bold; border-radius: 4px 4px 0 0; }
 #tabs a.on { background: #000080; color: #fff; }
-/* ORANGE PHONE EDIT: YouTube squares */
-.yt { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 26px; height: 26px; background: #a8a8a8; border: 2px solid; border-color: #fff #404040 #404040 #fff; text-decoration: none; flex-shrink: 0; }
-.yt svg { width: 12px; height: 12px; display: block; }
-.yt.on { background: #ff0000; }
-#tabs a.yttab { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 26px; height: 26px; padding: 0; background: #ff0000; }
-#tabs a.yttab.on { background: #000080; }
-#tabs a.yttab svg { width: 12px; height: 12px; display: block; }
-table.list td.ytc { width: 30px; }
 #wrap { display: flex; gap: 14px; padding: 12px; align-items: flex-start; }
 #main { flex: 1; min-width: 0; }
 #side { width: 190px; flex-shrink: 0; }
@@ -162,7 +154,6 @@ table.list tr:nth-child(even) td { background: #f0f4fb; }
   </div>
 </div>
 <script src="mohave-wtf-v1-catalog.js"></script>
-<script src="mohave-wtf-v1-videos.js"></script>
 <script>
 (function () {
   var C = MOHAVE_CATALOG;
@@ -218,22 +209,6 @@ table.list tr:nth-child(even) td { background: #f0f4fb; }
   function launch(p, label) { return '<a class="btn go" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + (label || "Launch Now") + '</a>'; }
   function details(p) { return '<a class="btn" href="#/product/' + esc(p.id) + '">Product Details</a>'; }
 
-  /* ORANGE PHONE EDIT: YouTube squares and Videos tab */
-  var V = window.MOHAVE_VIDEOS || {};
-  var PLAY = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="#fff"/></svg>';
-  function posted(p) { return Object.prototype.hasOwnProperty.call(V, p.id) && /^https:\/\//.test(V[p.id]); }
-  function yt(p) {
-    return posted(p)
-      ? '<a class="yt on" href="' + esc(V[p.id]) + '" target="_blank" rel="noopener" title="Watch on YouTube" aria-label="Watch ' + esc(p.title) + ' on YouTube">' + PLAY + '</a>'
-      : '<span class="yt" role="img" title="Not on YouTube yet" aria-label="Not on YouTube yet">' + PLAY + '</span>';
-  }
-  function videos() {
-    setTabs("videos");
-    var on = C.filter(posted).sort(byName), off = C.filter(function (p) { return !posted(p); }).sort(byName);
-    MAIN.innerHTML = '<h1 class="pg">Videos</h1><div class="crumb">You are here: <a href="#/home">Home</a> &gt; Videos</div><p>' + on.length + ' of ' + C.length + ' titles posted on YouTube.</p><table class="list"><tr><th></th><th>Product</th><th>YouTube</th></tr>' +
-      on.concat(off).map(function (p) { return '<tr><td class="ytc">' + yt(p) + '</td><td><a href="#/product/' + esc(p.id) + '">' + esc(p.title) + '</a></td><td>' + (posted(p) ? 'Posted' : '<span class="pending">Not yet</span>') + '</td></tr>'; }).join("") + '</table>';
-  }
-
   function card(p) {
     return '<div class="prod">' +
       '<div class="shot"><a class="frame" href="#/product/' + esc(p.id) + '">' + shotHTML(p) + '<div class="cap">Actual screen</div></a></div>' +
@@ -242,7 +217,7 @@ table.list tr:nth-child(even) td { background: #f0f4fb; }
         '<div class="tg">' + esc(p.tag) + '</div>' +
         '<p class="bl">' + esc(p.blurb) + '</p>' +
         '<div class="meta">Version ' + version(p) + ' &nbsp;|&nbsp; Released ' + fmtDate(p.date) + (p.spec ? ' &nbsp;|&nbsp; ' + p.spec.size + ' KB' : '') + ' &nbsp;|&nbsp; Item ' + sku(p) + '</div>' +
-        '<div class="acts">' + launch(p) + details(p) + yt(p) + '</div>' +
+        '<div class="acts">' + launch(p) + details(p) + '</div>' +
       '</div></div>';
   }
 
@@ -253,7 +228,6 @@ table.list tr:nth-child(even) td { background: #f0f4fb; }
       if (!n) return;
       t += '<a href="#/line/' + slug(l) + '"' + (active === l ? ' class="on"' : '') + '>' + esc(l) + ' (' + n + ')</a>';
     });
-    t += '<a href="#/videos" class="yttab' + (active === "videos" ? ' on' : '') + '" title="Videos" aria-label="Videos">' + PLAY + '</a>';
     document.getElementById("tabs").innerHTML = t;
   }
 
@@ -334,7 +308,7 @@ table.list tr:nth-child(even) td { background: #f0f4fb; }
       '<div class="tg" style="font-style:italic;color:#800000;font-family:Georgia,serif;font-size:15px;margin-bottom:10px">' + esc(p.tag) + '</div>' +
       '<div class="monitor">' + shotHTML(p) + '</div>' +
       '<p style="font-size:14px">' + esc(p.blurb) + '</p>' +
-      '<div class="order"><div>Suggested retail price <span class="was">$49.95</span></div><div class="now">FREE</div><div style="margin:6px 0 2px">' + launch(p, "Launch " + esc(p.title)) + '</div><div>' + yt(p) + '</div><div style="font-size:10px">Item ' + sku(p) + ' &nbsp;|&nbsp; Version ' + version(p) + ' &nbsp;|&nbsp; Released ' + fmtDate(p.date) + '</div></div>' +
+      '<div class="order"><div>Suggested retail price <span class="was">$49.95</span></div><div class="now">FREE</div><div style="margin:6px 0 2px">' + launch(p, "Launch " + esc(p.title)) + '</div><div style="font-size:10px">Item ' + sku(p) + ' &nbsp;|&nbsp; Version ' + version(p) + ' &nbsp;|&nbsp; Released ' + fmtDate(p.date) + '</div></div>' +
       '<h2 class="sec">Technical Specifications</h2><table class="spec">' + specRows + '</table>' +
       '<h2 class="sec">System Requirements</h2><table class="spec">' + reqRows + '</table>' +
       '<h2 class="sec">Product Information</h2><table class="spec">' +
@@ -399,7 +373,6 @@ table.list tr:nth-child(even) td { background: #f0f4fb; }
     else if (parts[0] === "products") products();
     else if (parts[0] === "downloads") downloads();
     else if (parts[0] === "new") list("What's New", 'You are here: <a href="#/home">Home</a> &gt; What\'s New', C.slice().sort(byDate).slice(0, 20), "", "The twenty most recent Mohave Tech releases and updates.");
-    else if (parts[0] === "videos") videos();
     else if (parts[0] === "support") support();
     else if (parts[0] === "about") about();
     else if (parts[0] === "search") search(parts.slice(1).join("/"));
