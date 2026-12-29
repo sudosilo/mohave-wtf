@@ -1201,7 +1201,7 @@ var MOHAVE_CATALOG = [
  },
  {
   "id": "67-press-proccessor",
-  "url": "https://67-press-proccessor.vercel.app",
+  "url": "https://sudosilo.github.io/67-press-proccessor/",
   "line": "Productivity and Utilities",
   "date": "2026-10-08",
   "title": "67 Press Processor",
