@@ -3557,7 +3557,7 @@ var MOHAVE_CATALOG = [
   "id": "2026-11-19-blue-just-five-more",
   "url": "https://2026-11-19-blue-just-five-more.vercel.app",
   "line": "Entertainment Software",
-  "date": "2026-11-18",
+  "date": "2026-11-19",
   "title": "Just Five More",
   "tag": "Always five more.",
   "blurb": "A work game where every task ends with a request to do five more. Work through seven tasks, write excuse memos and face a performance review that never rewards overachieving. Each shift posts to the Score Hub.",
