@@ -4220,6 +4220,222 @@ var MOHAVE_CATALOG = [
   }
  },
  {
+  "id": "2027-01-01-orange-gamefactory",
+  "url": "https://sudosilo.github.io/2027-01-01-orange-gamefactory/",
+  "line": "Entertainment Software",
+  "date": "2027-01-01",
+  "title": "Game Factory Deluxe",
+  "tag": "Order a game. Play it now.",
+  "blurb": "Pick a kind of game such as sudoku or bubble popping, choose a look, and tune the pieces, board and speed. Draw your own pictures, edit every part, then play it or share it.",
+  "ver": "",
+  "spec": {
+   "engine": "2D canvas graphics",
+   "audio": "Sound effects",
+   "online": "None required",
+   "hardware": "Touchscreen or mouse",
+   "storage": "Saves on device",
+   "size": 307
+  }
+ },
+ {
+  "id": "2027-01-01-blue-teleprompter",
+  "url": "https://sudosilo.github.io/2027-01-01-blue-teleprompter/",
+  "line": "Productivity and Utilities",
+  "date": "2027-01-01",
+  "title": "Teleprompter Pro",
+  "tag": "Read it like you know it.",
+  "blurb": "Scroll your script in chapters with Back, GO and Next buttons. Record yourself with the front camera, stop at talk breaks, mirror the text for glass, and edit lines or import a whole file.",
+  "ver": "3",
+  "spec": {
+   "engine": "Standard HTML interface",
+   "audio": "None",
+   "online": "None required",
+   "hardware": "Touchscreen, front camera",
+   "storage": "Saves on device",
+   "size": 24
+  }
+ },
+ {
+  "id": "2027-01-01-blue-snakeskins",
+  "url": "https://sudosilo.github.io/2027-01-01-blue-snakeskins/",
+  "line": "Entertainment Software",
+  "date": "2027-01-01",
+  "title": "Snake Skins Collection",
+  "tag": "Same snake. New skin.",
+  "blurb": "Steer the snake with an on screen pad to eat and grow through the levels. Pick a skin and a color before you start, and try to beat your best score.",
+  "ver": "",
+  "spec": {
+   "engine": "2D canvas graphics",
+   "audio": "Sound effects",
+   "online": "None required",
+   "hardware": "Touchscreen",
+   "storage": "Saves on device",
+   "size": 28
+  }
+ },
+ {
+  "id": "2027-01-01-blue-moonzip",
+  "url": "https://sudosilo.github.io/2027-01-01-blue-moonzip/",
+  "line": "Entertainment Software",
+  "date": "2027-01-01",
+  "title": "MoonZip Tycoon",
+  "tag": "We asked several lawyers. Most said no.",
+  "blurb": "Run a zipline on the moon. Keep the slider in the green, clip tourists onto the cable, and tap the tumbling ones when it snaps. Spend your earnings on upgrades and deal with random events.",
+  "ver": "",
+  "spec": {
+   "engine": "2D canvas graphics",
+   "audio": "None",
+   "online": "None required",
+   "hardware": "Touchscreen",
+   "storage": "Saves on device",
+   "size": 51
+  }
+ },
+ {
+  "id": "2027-01-01-blue-meshtastic",
+  "url": "https://sudosilo.github.io/2027-01-01-blue-meshtastic/",
+  "line": "Entertainment Software",
+  "date": "2027-01-01",
+  "title": "Meshtactics",
+  "tag": "Every hop counts.",
+  "blurb": "A learning game about mesh radio. Place nodes on a map, send messages, and watch packets hop from node to node. Work through missions about height, hop limits, roles and bridging long distances.",
+  "ver": "2",
+  "spec": {
+   "engine": "Standard HTML interface with map",
+   "audio": "Sound effects",
+   "online": "None required",
+   "hardware": "Touchscreen or mouse",
+   "storage": "Saves on device",
+   "size": 2
+  }
+ },
+ {
+  "id": "2026-12-31-green-helicopter",
+  "url": "https://sudosilo.github.io/2026-12-31-green-helicopter/",
+  "line": "Entertainment Software",
+  "date": "2027-01-01",
+  "title": "Helicopter Practice Simulator",
+  "tag": "Hover first. Brag later.",
+  "blurb": "Fly a small helicopter on a quiet airfield. Steer by tilting the phone or with a touch stick, and choose how much help you want. Practice hovering, turns, landings and engine failures.",
+  "ver": "",
+  "spec": {
+   "engine": "3D graphics",
+   "audio": "Engine sound",
+   "online": "None required",
+   "hardware": "Touchscreen, motion sensor",
+   "storage": "Saves on device",
+   "size": 5
+  }
+ },
+ {
+  "id": "scorpion-supper",
+  "url": "https://scorpion-supper.vercel.app",
+  "line": "Entertainment Software",
+  "date": "2026-11-09",
+  "title": "Scorpion Supper",
+  "tag": "Eat big. Hide from coyotes.",
+  "blurb": "Steer a scorpion across an open range and eat to grow. Blue rings are food, amber rings need the claw, and red rings bite. When a coyote shows up, hide in a coop.",
+  "ver": "7",
+  "spec": {
+   "engine": "2D canvas graphics",
+   "audio": "None",
+   "online": "None required",
+   "hardware": "Touchscreen or mouse",
+   "storage": "Saves on device",
+   "size": 40
+  }
+ },
+ {
+  "id": "rosetta-pone",
+  "url": "https://rosetta-pone.vercel.app",
+  "line": "Productivity and Utilities",
+  "date": "2026-10-17",
+  "title": "Rosetta Pone Translator",
+  "tag": "Read the oldest writing.",
+  "blurb": "Paste cuneiform signs or type a transliteration and see the readings and an English meaning for each sign. Tap the sign keyboard to build your input, and every key shows what it means.",
+  "ver": "",
+  "spec": {
+   "engine": "Standard HTML interface",
+   "audio": "None",
+   "online": "None required",
+   "hardware": "Touchscreen or mouse",
+   "storage": "None",
+   "size": 15
+  }
+ },
+ {
+  "id": "particular-lenticular",
+  "url": "https://particular-lenticular.vercel.app",
+  "line": "Productivity and Utilities",
+  "date": "2026-11-09",
+  "title": "Lenticular Tilt",
+  "tag": "Tilt to change the picture.",
+  "blurb": "Add a left, a center and a right photo, then tilt the phone to shift between them like a lenticular card. Set the tilt range and the number of lens lines, or use the manual slider.",
+  "ver": "",
+  "spec": {
+   "engine": "2D canvas graphics",
+   "audio": "None",
+   "online": "None required",
+   "hardware": "Touchscreen, motion sensor",
+   "storage": "None",
+   "size": 9
+  }
+ },
+ {
+  "id": "downfree-foundry",
+  "url": "https://downfree-foundry.vercel.app",
+  "line": "Productivity and Utilities",
+  "date": "2026-11-06",
+  "title": "Road Layers Studio",
+  "tag": "Stack every drive on one road.",
+  "blurb": "Pick clips of the same stretch of road, line them up, and build a composite with every car on one road. Scrub it, tint it by clip, and record it as a video. Also has a library, a map and a lane tracker.",
+  "ver": "",
+  "spec": {
+   "engine": "2D canvas graphics",
+   "audio": "Sound effects",
+   "online": "None required",
+   "hardware": "Touchscreen or mouse",
+   "storage": "Saves on device",
+   "size": 139
+  }
+ },
+ {
+  "id": "bpm-finder",
+  "url": "https://bpm-finder.vercel.app",
+  "line": "Multimedia and Audio",
+  "date": "2026-10-28",
+  "title": "BPM Finder",
+  "tag": "How fast is this song?",
+  "blurb": "Hold your phone near a speaker and read the tempo in beats per minute on a big dial. Tap along to find a tempo yourself and see songs that match, including half time and double time.",
+  "ver": "",
+  "spec": {
+   "engine": "Standard HTML interface",
+   "audio": "Microphone input",
+   "online": "None required",
+   "hardware": "Touchscreen, microphone",
+   "storage": "Saves on device",
+   "size": 16
+  }
+ },
+ {
+  "id": "67-idea-generator",
+  "url": "https://67-idea-generator.vercel.app",
+  "line": "Productivity and Utilities",
+  "date": "2026-11-03",
+  "title": "67 Idea Generator",
+  "tag": "Sixty seconds. Go.",
+  "blurb": "Pick a style and record a sixty second pitch while a color wipe counts the time. Takes are transcribed, can be read back in a voice you choose, and are saved in projects you can export.",
+  "ver": "",
+  "spec": {
+   "engine": "Standard HTML interface",
+   "audio": "Voice playback",
+   "online": "Internet required for voice",
+   "hardware": "Touchscreen, microphone",
+   "storage": "Saves on device",
+   "size": 34
+  }
+ },
+ {
   "id": "mohave-wtf",
   "url": "https://mohave-wtf.vercel.app",
   "line": "Mohave Labs",
